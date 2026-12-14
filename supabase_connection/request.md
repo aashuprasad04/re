@@ -12,7 +12,6 @@ URL = f"{BASE_URL}/{table_name}"
 
 headers = {
     "apikey": API_KEY,
-    "Authorization": f"Bearer {API_KEY}",
     "Content-Type": "application/json",s
     "Prefer": "return=representation",
 }
@@ -24,6 +23,15 @@ response = requests.post(URL, headers=headers, json=data)
 print(response.status_code)
 print(response.json())
 ```
+```py
+headers = {
+    "apikey": API_KEY,
+    "Authorization": f"Bearer {API_KEY}",
+    "Content-Type": "application/json",s
+    "Prefer": "return=representation",
+}
+```
+
 <br><br>
 
 
