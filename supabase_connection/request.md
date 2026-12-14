@@ -12,6 +12,7 @@ URL = f"{BASE_URL}/{table_name}"
 
 headers = {
     "apikey": API_KEY,
+    "Authorization": f"Bearer {API_KEY}",
     "Content-Type": "application/json",s
     "Prefer": "return=representation",
 }
@@ -26,7 +27,6 @@ print(response.json())
 ```py
 headers = {
     "apikey": API_KEY,
-    "Authorization": f"Bearer {API_KEY}",
     "Content-Type": "application/json",s
     "Prefer": "return=representation",
 }
