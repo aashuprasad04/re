@@ -123,3 +123,83 @@ print(type(c), "", c)
 
 '''
 ```
+
+## List
+```py
+# list
+# Converts an iterable into a list.
+
+a = list("Python")
+b = list({10, 20, 30})
+c = list((1, 2, 3))
+
+print(type(a), "", a)
+print(type(b), "", b)
+print(type(c), "", c)
+
+'''
+┌──(kali㉿localhost)-[~/…/7th_sem/placement/skills/a-python_programming]
+└─$ python d3vil.py
+<class 'list'>  ['P', 'y', 't', 'h', 'o', 'n']
+<class 'list'>  [10, 20, 30]
+<class 'list'>  [1, 2, 3]
+
+'''
+```
+
+## Tuple
+```py
+# tuple
+# Converts an iterable into a tuple
+
+a = tuple([10, 20, 30])
+b = tuple("python")
+c = tuple({1,2,3})
+
+print(type(a), "", a)
+print(type(b), "", b)
+print(type(c), "", c)
+
+
+'''
+┌──(kali㉿localhost)-[~/…/7th_sem/placement/skills/a-python_programming]
+└─$ python d3vil.py
+<class 'tuple'>  (10, 20, 30)
+<class 'tuple'>  ('p', 'y', 't', 'h', 'o', 'n')
+<class 'tuple'>  (1, 2, 3)
+                             
+'''                             
+```
+
+## Set
+```py
+# set
+# Converts an iterable into a set, Duplicates elements are removed
+
+'''
+Syntax      :   {}
+Ordered     :   NO
+Mutable     :   Yes
+Duplicate   :   No
+Indexing    :   Not Supported
+
+'''
+
+a = set([10, 20, 20, 30])
+b = set("hello")
+
+print(type(a), "", a)
+print(type(b), "", b)
+
+'''
+┌──(kali㉿localhost)-[~/…/7th_sem/placement/skills/a-python_programming]
+└─$ python d3vil.py
+<class 'set'>  {10, 20, 30}
+<class 'set'>  {'h', 'e', 'o', 'l'}
+
+'''
+```
+
+
+
+
